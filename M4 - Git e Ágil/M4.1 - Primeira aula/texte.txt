@@ -1,3 +1,6 @@
 Este é um arquivo de teste para praticar Git.
 Este é um arquivo de teste para praticar Git.
 Esta linha foi adicionada na branch feature/teste.
+
+
+Esta linha foi adicionada na branch feature/conflito.
