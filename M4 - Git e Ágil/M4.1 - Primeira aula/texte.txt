@@ -6,4 +6,4 @@ Esta linha foi adicionada na branch feature/teste.
 aqui foi um teste 2
 mudança feita na feature teste
 
-testeBranch
+fazendo teste na testeBranch
