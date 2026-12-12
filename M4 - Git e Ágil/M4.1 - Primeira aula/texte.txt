@@ -7,6 +7,6 @@ aqui foi um teste 2
 mudança feita na feature teste
 
 fazendo teste na testeBranch
-
+testando novamente os conflitos
 
 novamente alterando na main
