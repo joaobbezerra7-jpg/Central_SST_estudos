@@ -29,3 +29,5 @@ Termo: Kanban
 Definição curta: Método de organização baseado em quadros(listas)
 Onde aparece: Métodologia ágil,Trello,etc
 Como eu explicaria em reunião: Método pra gerenciar as tarefas dividindo em listas com tarefas,para gerenciar a execução
+
+testtando coisas aqui
