@@ -1,12 +1,25 @@
-🔄 REVISÃO RÁPIDA — LESSON 5
-Antes de começar, responda sem consultar:
+Termo: Branch
+Definição curta: Ramificação de um projeto
+Onde aparece: Projetos com git
+Como eu explicaria em reunião: 
+Uma ramificação de um projeto,onde podemos trabalhar em funcionalidades,recursos,testes ou ideias sem compormeter a versão estável do projeto
 
-O que é o .gitignore e para que serve?
--> Arquivo que serve como "aviso" pro git sobre quais tipos de arquivos devem ser ignorados
 
-Por que o .env deve estar no .gitignore?
--> Pois esses dados podem ir pro repositório,podendo vazar
+Termo: Merge
+Definição curta: Junção de Branches
+Onde aparece: Projetos git
+Como eu explicaria em reunião: 
+Ocorre quando juntamos uma branch na branch atual
 
-O que acontece se um arquivo já foi commitado e depois é adicionado ao .gitignore?
--> Ele continua rastreável,pois o gitignore apenas considera os arquivos não comitados
+Termo: Fast-forward
+Definição curta: Quando a Main não foi alterada desde a criação da branc
+Onde aparece: Projetos git
+Como eu explicaria em reunião: 
+Se a Main não foi alterada quando a branc foi criada, esse merge vai avançar o poteiro da Main para essa branch
+
+Termo: Merge commit
+Definição curta: Quando a Main foi alterada
+Onde aparece: Projetos git
+Como eu explicaria em reunião: 
+Se a main foi alterada, então um novo commit é criado,onde juntamos os hist´roicos das duas branches, e esse novo commit terá dois pais,que serão as branches que deram Merge
 
