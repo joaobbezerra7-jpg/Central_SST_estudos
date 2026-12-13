@@ -1,0 +1,25 @@
+# Dependências
+node_modules/
+bin/
+obj/
+
+# Segredos
+.env
+*.key
+appsettings.Development.json
+
+# Logs
+*.log
+
+# IDE
+.vs/
+.vscode/
+*.user
+
+# Python
+__pycache__/
+*.pyc
+
+# Build
+dist/
+build/
