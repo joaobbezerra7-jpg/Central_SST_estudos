@@ -49,7 +49,7 @@ Repositório remoto (push, pull, origin)
 
 Exercício 3 — Perguntas
 Qual é o fluxo completo do Git (do branch ao pull)?
-Git checkout -b (nome da branch) -> (desenvolvimento) -> git add -> git commit -> Git push -u (nome na branch) -> git push
+Git pull --> Git checkout -b (nome da branch) -> (desenvolvimento) -> git add -> git commit -> Git push -u (nome na branch) -> git push
 Git pull (se houver conflito resolve) -- (desenvolvimento) -- git add -- git commit -- git push (se repete)
 O que acontece em cada etapa?
 Checkout: Cria a branch e troca a atual por ela
